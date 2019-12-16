@@ -39,6 +39,8 @@
 ### Workflow<a id="sec-1-4-1"></a>
 
 -   create an account (XEP-0077)
+    -   at the moment there is no xmpp extension allowing for guest users
+    -   I think the most straightforward way is for client to supply random data to the server and creates a dummy account which is deleted at the end of the call
 -   do the service discovery to check the server supports whatever is needed (e.g. MUC, Jingle etc.) (XEP-0030)
 -   try to connect to server over SCION first (if rains resolution returns true), otherwise use IP - you could also indicate to the user which one was used to connect
     -   I will also need this to be able to make c2s over scion
@@ -68,4 +70,3 @@
 -   find a way to share server log file with Mike (this should help with the development)
     -   log and config file accessible at port 6060 over http (hostname:6060/log/ and hostname:6060/config/)
 -   use profanity (console, good for everything but in-band registration) or Psi (GUI client)
--   TODO look into the guest accounts on XMPP (so that user doesn't have to register)
